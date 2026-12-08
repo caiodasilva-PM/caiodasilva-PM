@@ -11,9 +11,15 @@
 
 ## About
 
-I am a Product Manager with an engineering background and more than five years of experience connecting business strategy, digital products and artificial intelligence. I turn complex problems into clear product choices—from portfolio priorities and discovery to delivery, adoption and review.
+I am an AI Product Manager with an engineering background and more than five years of experience connecting business strategy, digital products and artificial intelligence. I turn complex problems into clear product choices—from portfolio priorities and discovery to delivery, adoption and review.
 
 My work combines strategic alignment with hands-on execution: framing opportunities, navigating trade-offs, building outcome-led roadmaps and establishing the indicators teams need to learn and decide.
+
+### What I bring
+
+- **Portfolio perspective:** align initiatives, capacity and dependencies around strategic outcomes.
+- **Product leadership:** move from ambiguous problems to evidence, priorities, roadmaps, delivery and adoption.
+- **AI product building:** combine responsible AI thinking with hands-on, AI-assisted software creation to accelerate learning.
 
 ## Product Management Framework
 
