@@ -12,11 +12,11 @@ How I reframed a broad automation ambition into a governed portfolio of 21 initi
 
 [Open showcase →](ai-transformation/README.md)
 
-### 02 — 3GO commercial transformation
+### 02 — RVV App — commercial transformation
 
 How field discovery, journey redesign and gamification helped turn a fragmented seller workflow into a measurable product experience, reducing the operating footprint from 90 to 7 people.
 
-[Open showcase →](3go/README.md)
+[Open showcase →](rvv-app/README.md)
 
 ### 03 — AI product builder
 
