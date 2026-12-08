@@ -1,10 +1,10 @@
-# AI Enablement Program
+# AI Bootcamp — Applied Enablement Program
 
 > Public, anonymized case reconstruction. Participation figures and internal materials are withheld pending publication approval.
 
 ## Executive summary
 
-An AI enablement initiative was approached as a product: define user groups, desired behaviours, learning journeys, feedback loops and evidence of application—not training attendance alone.
+An AI enablement initiative was approached as a product: define user groups, desired behaviours, learning journeys, feedback loops and evidence of application—not training attendance alone. The first cohort included **19 professionals**.
 
 ## Business context
 

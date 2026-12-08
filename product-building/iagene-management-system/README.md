@@ -1,6 +1,6 @@
 # IAGENE Management System
 
-**Public status:** High-level initiative summary — detailed modules and demo availability pending confirmation.
+**Public status:** Production — detailed modules and public demo packaging pending confirmation.
 
 ## Summary
 

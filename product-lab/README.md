@@ -6,10 +6,10 @@ The Product Lab is a learning environment for exploring product opportunities at
 
 | Product | Current public status | Focus | Evidence boundary |
 |---|---|---|---|
-| [Personal Finance AI](personal-finance-ai/README.md) | Concept documentation | Household financial clarity and privacy | Demo, integrations and implementation status require confirmation |
-| [AI-powered CRM](ai-powered-crm/README.md) | Concept documentation | Commercial workflow automation | Architecture, demo and source availability require confirmation |
+| [Personal Finance AI](personal-finance-ai/README.md) | Production | Household financial clarity and privacy | Public demo must use synthetic data |
+| [Client Management Platform](ai-powered-crm/README.md) | Production | Client workflows and customer-facing website | Public demo and source require IP/privacy review |
 
-Status labels are deliberately conservative. They will only move to prototype, MVP or live when supporting evidence and publication rights are confirmed.
+Public demos should use synthetic data and exclude credentials, customer records and proprietary integrations.
 
 ## Product principles
 

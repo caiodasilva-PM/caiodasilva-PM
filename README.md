@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/caio-da-silva/">LinkedIn</a> ·
   <a href="#selected-case-studies">Case studies</a> ·
+  <a href="#product-landscape">Product landscape</a> ·
   <a href="toolkit/README.md">Product toolkit</a> ·
   <a href="product-lab/README.md">Product lab</a>
 </p>
@@ -55,21 +56,34 @@ Translate objectives into KPI trees, definitions, baselines, targets, guardrails
 
 These figures are presented without company or product identification. FTE-equivalent describes released capacity—not layoffs or automatic cash savings.
 
+Additional outcomes include reducing an operational back office from **90 to 7 people**, shortening commercial analysis from **three days to hours**, supporting a product used by approximately **200 sellers**, enabling **19 professionals** through an AI bootcamp and governing a portfolio of **30+ digital products**.
+
+## Product Landscape
+
+<p align="center">
+  <img src="assets/portfolio-landscape.svg" alt="Portfolio landscape across AI transformation, commercial products, portfolio systems and independent product building" width="100%">
+</p>
+
+My portfolio spans enterprise AI transformation, commercial-product adoption, international product scaling, innovation workflows and hands-on product construction.
+
 ## Selected Case Studies
 
-- **[Enterprise AI Transformation](cases/enterprise-ai-transformation/README.md)** — Reframing an AI initiative portfolio around value, feasibility, adoption and operating readiness.
-- **[Sales Force Digitalization](cases/sales-force-digitalization/README.md)** — Turning a fragmented commercial workflow into a product hypothesis, pilot, rollout and adoption journey.
-- **[AI Enablement Program](cases/ai-enablement/README.md)** — Treating capability building as a product with users, outcomes, feedback loops and continuous improvement.
-- **[Digital Product Portfolio](cases/digital-product-portfolio/README.md)** — Establishing visibility, governance and decision cadence across a diverse product portfolio.
+- **[Start SA — Enterprise AI Transformation](cases/enterprise-ai-transformation/README.md)** — Managing 21 initiatives and an operating model for 60 agents, with 51 FTE-equivalent of released capacity.
+- **[3GO — Commercial Transformation & Gamification](cases/3go/README.md)** — Redesigning a commercial journey, reducing operational effort and driving adoption through gamification.
+- **[RVV / Trigo — Variable Compensation Product](cases/rvv-trigo/README.md)** — Building and scaling a mobile product for performance and compensation visibility.
+- **[Trigo Colombia — Product Internationalization](cases/trigo-colombia/README.md)** — Balancing a reusable product core with local rules and operating needs.
+- **[Prisma — Innovation Demand Management](cases/prisma/README.md)** — Centralizing 50+ demands across 12 business areas to improve prioritization and visibility.
+- **[AI Bootcamp](cases/ai-enablement/README.md)** — Designing an applied enablement program for 19 professionals.
+- **[Digital Product Portfolio](cases/digital-product-portfolio/README.md)** — Governing 30+ products and connecting product health with investment decisions.
 
 ## Product Lab
 
 The **[Product Lab](product-lab/README.md)** is where I explore product concepts and build learning-oriented prototypes at the intersection of AI, automation and everyday workflows.
 
-- **[Personal Finance AI](product-lab/personal-finance-ai/README.md)** — A privacy-first product concept for household financial clarity.
-- **[AI-powered CRM](product-lab/ai-powered-crm/README.md)** — A product concept for reducing commercial workflow friction through automation and conversational interfaces.
+- **[Personal Finance AI](product-lab/personal-finance-ai/README.md)** — A production product for household financial clarity with a privacy-first approach.
+- **[Client Management Platform](product-lab/ai-powered-crm/README.md)** — A production client-management product with a customer-facing website and workflow automation.
 
-Product status, demos and source availability are stated conservatively until ownership, privacy and readiness are confirmed.
+Public demos and source availability remain subject to privacy and intellectual-property review.
 
 ## Product Building Experience
 
