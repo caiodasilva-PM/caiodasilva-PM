@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Product Management Framework</title>
+  <desc id="desc">Four cards representing Portfolio Management, Product Management, Roadmapping and Product Analytics.</desc>
+  <rect width="1200" height="330" rx="22" fill="#111214"/>
+  <text x="48" y="56" fill="#F4F4F5" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">A decision system for product work</text>
+  <text x="48" y="86" fill="#A1A1AA" font-family="Arial, Helvetica, sans-serif" font-size="16">Strategy becomes useful when it shapes choices, learning and measurable outcomes.</text>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g transform="translate(48 120)"><rect width="258" height="158" rx="14" fill="#1B1D21" stroke="#34363B"/><rect width="258" height="5" rx="3" fill="#E65B56"/><text x="20" y="45" fill="#F4F4F5" font-size="19" font-weight="700">Portfolio</text><text x="20" y="76" fill="#A1A1AA" font-size="14">Align · Govern · Prioritize</text><text x="20" y="110" fill="#F4F4F5" font-size="14">Value, risk, capacity</text><text x="20" y="132" fill="#F4F4F5" font-size="14">and dependencies</text></g>
+    <g transform="translate(330 120)"><rect width="258" height="158" rx="14" fill="#1B1D21" stroke="#34363B"/><rect width="258" height="5" rx="3" fill="#E65B56"/><text x="20" y="45" fill="#F4F4F5" font-size="19" font-weight="700">Product</text><text x="20" y="76" fill="#A1A1AA" font-size="14">Discover · Decide · Deliver</text><text x="20" y="110" fill="#F4F4F5" font-size="14">Problems, hypotheses</text><text x="20" y="132" fill="#F4F4F5" font-size="14">and adoption</text></g>
+    <g transform="translate(612 120)"><rect width="258" height="158" rx="14" fill="#1B1D21" stroke="#34363B"/><rect width="258" height="5" rx="3" fill="#E65B56"/><text x="20" y="45" fill="#F4F4F5" font-size="19" font-weight="700">Roadmapping</text><text x="20" y="76" fill="#A1A1AA" font-size="14">Frame · Sequence · Adapt</text><text x="20" y="110" fill="#F4F4F5" font-size="14">Outcomes, confidence</text><text x="20" y="132" fill="#F4F4F5" font-size="14">and trade-offs</text></g>
+    <g transform="translate(894 120)"><rect width="258" height="158" rx="14" fill="#1B1D21" stroke="#34363B"/><rect width="258" height="5" rx="3" fill="#E65B56"/><text x="20" y="45" fill="#F4F4F5" font-size="19" font-weight="700">Analytics</text><text x="20" y="76" fill="#A1A1AA" font-size="14">Define · Observe · Learn</text><text x="20" y="110" fill="#F4F4F5" font-size="14">KPIs, guardrails</text><text x="20" y="132" fill="#F4F4F5" font-size="14">and decision rules</text></g>
+  </g>
+</svg>
+
