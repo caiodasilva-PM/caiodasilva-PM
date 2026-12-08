@@ -44,7 +44,7 @@ FTE-equivalent means released operational capacity — not layoffs or automatic 
 
 Portfolio strategy, executive alignment, operating model and value realization across 21 initiatives and 60 AI agents.
 
-### [02 — 3GO commercial transformation](showcases/3go/README.md)
+### [02 — RVV App — commercial transformation](showcases/rvv-app/README.md)
 
 Field discovery, seller-journey redesign, gamification and adoption strategy connected to measurable operational change.
 
