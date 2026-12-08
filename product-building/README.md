@@ -4,8 +4,8 @@ This area documents hands-on product construction using AI-assisted development.
 
 ## Initiatives
 
-- [Corporate AI-assisted apps](corporate-ai-assisted-apps/README.md) — three applications created with vibe coding in a corporate setting.
-- [IAGENE Management System](iagene-management-system/README.md) — a complete management-system initiative developed by IAGENE.
+- [AI-assisted product systems](corporate-ai-assisted-apps/README.md) — three applications covering AI initiative management, strategic engineering requests and portfolio performance.
+- [IAGENE Management System](iagene-management-system/README.md) — a complete management-system initiative developed during my time as co-founder.
 
 ## Publication standard
 

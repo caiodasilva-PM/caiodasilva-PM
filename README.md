@@ -45,7 +45,15 @@ Translate objectives into KPI trees, definitions, baselines, targets, guardrails
 
 ## Selected Impact
 
-I have contributed to enterprise AI transformation, sales-force digitalization, AI enablement and multi-product portfolio governance. Public case studies focus on the decisions, operating models and lessons that can be shared safely; company-sensitive metrics are intentionally omitted pending publication approval.
+<p align="center">
+  <img src="assets/impact.svg" alt="Selected impact: 21 AI initiatives managed, an operating model for 60 AI agents and 51 FTE-equivalent of operational capacity released" width="100%">
+</p>
+
+- **21 AI initiatives managed** across prioritization, stakeholder alignment, delivery governance and value tracking.
+- **60 AI agents structured** through an agent operating model that clarified purpose, ownership and portfolio relationships.
+- **51 FTE-equivalent of operational capacity released**, connecting AI delivery to a measurable operational outcome.
+
+These figures are presented without company or product identification. FTE-equivalent describes released capacity—not layoffs or automatic cash savings.
 
 ## Selected Case Studies
 
@@ -67,8 +75,8 @@ Product status, demos and source availability are stated conservatively until ow
 
 Beyond product strategy and governance, I use AI-assisted development to turn product hypotheses into working software and accelerate learning.
 
-- **[Corporate AI-assisted apps](product-building/corporate-ai-assisted-apps/README.md)** — Three applications created through vibe coding in a corporate environment. Product names, workflows and results remain confidential until publication approval.
-- **[IAGENE Management System](product-building/iagene-management-system/README.md)** — A complete management-system initiative developed by IAGENE, documented publicly at a safe, high level while scope, ownership and demo availability are confirmed.
+- **[AI-assisted product systems](product-building/corporate-ai-assisted-apps/README.md)** — Three working applications spanning AI initiative management, engineering-request orchestration and product-portfolio performance.
+- **[IAGENE Management System](product-building/iagene-management-system/README.md)** — A complete management-system initiative built during my time as co-founder, combining product direction with hands-on development.
 
 This experience complements—not replaces—discovery, product judgment, security review, engineering quality and responsible rollout.
 
