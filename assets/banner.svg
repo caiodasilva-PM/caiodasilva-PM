@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Caio da Silva — AI Product Manager</title>
+  <desc id="desc">Graphite banner with the headline AI Product Manager, Digital Product Portfolio and Strategy, and the tagline From product strategy to measurable business impact.</desc>
+  <rect width="1200" height="360" rx="24" fill="#111214"/>
+  <rect x="48" y="48" width="8" height="264" rx="4" fill="#E65B56"/>
+  <path d="M930 0h270v270L930 0Z" fill="#1B1D21"/>
+  <circle cx="1085" cy="112" r="58" fill="none" stroke="#34363B" stroke-width="2"/>
+  <circle cx="1085" cy="112" r="12" fill="#E65B56"/>
+  <text x="88" y="105" fill="#A1A1AA" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="4">CAIO DA SILVA</text>
+  <text x="88" y="174" fill="#F4F4F5" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700">AI Product Manager</text>
+  <text x="88" y="222" fill="#F4F4F5" font-family="Arial, Helvetica, sans-serif" font-size="28">Digital Product Portfolio &amp; Strategy</text>
+  <line x1="88" y1="256" x2="680" y2="256" stroke="#34363B"/>
+  <text x="88" y="295" fill="#A1A1AA" font-family="Arial, Helvetica, sans-serif" font-size="21">From product strategy to measurable business impact.</text>
+</svg>
+
