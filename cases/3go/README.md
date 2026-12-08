@@ -1,44 +1,52 @@
 # 3GO — Commercial Transformation & Gamification
 
-> Public case study. Company identity, internal architecture and sensitive commercial data are intentionally omitted.
+> Public, sanitized case. Company identity, restricted architecture and commercial data are intentionally omitted.
 
-## Executive summary
+![3GO impact summary](../../assets/3go-impact.svg)
 
-3GO transformed a fragmented commercial operation into a digital, measurable and more engaging seller journey. My role combined Product Management, field discovery, adoption strategy and gamification. The reported operational footprint moved from **90 to 7 people**, while the analysis cycle moved from **three days to hours**.
+## Executive decision
 
-## Context and problem
+The apparent problem was reporting speed. Field discovery revealed a larger product problem: a fragmented seller routine, slow onboarding and management signals arriving too late for action.
 
-Commercial workflows depended on manual back-office activities and late consolidation of results. Sellers had limited visibility during the working day, new team members faced a slow integration journey and managers could not act quickly on performance signals.
+I reframed the roadmap from digitizing reports to designing the seller's operating journey. The resulting transformation reduced the process staffing footprint from **90 to 7 people** and moved the commercial analysis cycle from **three days to hours**.
 
-## Discovery
+## Discovery evidence
 
-I mapped the daily journey with sellers, conducted discovery conversations and used NPS and usage signals to identify adoption barriers. The evidence showed that the product needed to be part of the seller's routine—not another reporting destination.
+- Seller-journey mapping exposed fragmented daily activities and handoffs.
+- Discovery conversations identified onboarding and workflow-fit barriers.
+- NPS and usage signals showed that launch communication alone would not create adoption.
+- Initial average usage was **46%**; an **80% adoption objective** guided engagement actions. Final attainment is not represented as a confirmed result.
 
-## Product strategy
+![Seller journey transformation](../../assets/3go-journey.svg)
 
-The strategy combined process digitization with a gamified experience. Daily activities generated progress and points, giving new sellers a guided path from their first day and creating a clearer connection between actions, targets and recognition.
+## Product choice
 
-## My role
+The solution combined process digitization with a gamified workflow. Daily activities created visible progress and points, new sellers received a guided path from day one and managers gained earlier signals for intervention.
 
-- Product Manager for discovery, roadmap, prioritization and stakeholder alignment.
-- Field research with sellers and synthesis of adoption barriers.
-- Definition of gamification mechanics and onboarding journey.
-- Coordination of rollout, training, NPS and product-evolution cycles.
-- Use of an A/B test in an earlier product phase; method and sample details remain confidential.
+## Trade-offs
 
-## Outcomes
+| Tension | Product decision |
+| --- | --- |
+| Feature volume vs. routine clarity | Prioritize mechanics tied to desired seller behaviours |
+| Fast rollout vs. learning quality | Keep NPS, field feedback and usage review in the rollout loop |
+| Engagement vs. manipulation | Use points for progress and recognition, not as the product outcome |
+| Standardization vs. field reality | Preserve a coherent journey while learning from seller context |
 
-- Operational back-office footprint: **90 → 7 people** (92.2% reduction in required process staffing; not a statement about layoffs).
-- Commercial analysis cycle: **three days → hours**.
-- Initial average usage: **46%**; an **80% adoption objective** guided the engagement actions. Final attainment requires confirmation before it is represented as a result.
-- A related order solution reported **+35% sales volume** for large accounts; attribution and period should be validated before being treated as a causal product result.
+## What I owned
 
-## Product lessons
+Discovery, roadmap, prioritization, stakeholder alignment, gamification mechanics, onboarding journey, rollout, training, NPS and product-evolution cycles. An earlier phase used an A/B test; sample and internal details remain confidential.
 
-Adoption was not a communication problem alone. Workflow fit, onboarding, feedback, incentives and manager visibility had to evolve together. Gamification worked as a behaviour-design layer, not as decoration.
+## Outcome and boundaries
 
-## Evidence still to add
+- **90 → 7 people** in required process staffing, a 92.2% reduction in the operating footprint.
+- **Three days → hours** in the commercial analysis cycle.
+- A related order solution reported **+35% sales volume** for large accounts; attribution and period still require validation, so it is not presented as a causal product result.
 
-Sanitized journey map, final adoption series, A/B test design and approved interface reconstruction.
+## What I would improve next
 
-[← Back to profile](../../README.md)
+- Preserve a continuous adoption series with cohort and role segmentation.
+- Connect gamification events to downstream commercial behaviours.
+- Document the A/B test design in a synthetic, recruiter-safe format.
+
+[View the visual showcase](../../showcases/3go/README.md) · [← Back to profile](../../README.md)
+
