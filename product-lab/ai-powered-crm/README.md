@@ -1,6 +1,6 @@
-# AI-powered CRM
+# Client Management Platform
 
-**Public status:** Concept documentation — implementation and demo status pending confirmation.
+**Public status:** Production — includes a customer-facing website; public demo and source packaging pending privacy/IP review.
 
 ## Opportunity
 
@@ -26,7 +26,7 @@ If conversational interactions can create reviewable CRM suggestions and surface
 
 Customer data requires purpose limitation, access control, auditability and retention rules. Generated messages and record updates should be reviewable; sensitive actions should never execute silently.
 
-## Learning roadmap
+## Evolution roadmap
 
 **Now:** validate the highest-friction commercial workflows and data boundaries.  
 **Next:** test a narrow capture-and-review prototype using synthetic data.  

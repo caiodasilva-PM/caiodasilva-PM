@@ -1,6 +1,6 @@
 # Personal Finance AI
 
-**Public status:** Concept documentation — implementation and demo status pending confirmation.
+**Public status:** Production — public demo and source packaging pending privacy review.
 
 ## Opportunity
 

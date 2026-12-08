@@ -4,7 +4,7 @@
 
 ## Executive summary
 
-A diverse digital-product landscape required shared visibility, consistent decision criteria and a review cadence that connected strategic intent to product-level action.
+A landscape of **30+ digital products** required shared visibility, consistent decision criteria and a review cadence that connected strategic intent to product-level action. I held direct portfolio-management responsibility with leadership support.
 
 ## Business context
 
@@ -16,7 +16,7 @@ Leaders needed an investment and risk view. Product owners needed clear expectat
 
 ## My role and team boundaries
 
-I contributed to portfolio inventory, alignment, review routines and indicator thinking. Product outcomes remained jointly owned by product, business, technology and operational leaders.
+I managed the portfolio inventory, strategic alignment, review routines and indicator model, working with leadership and technical owners. The operating scope included eight developers in the most recent record, while product outcomes remained jointly owned by product, business, technology and operational leaders.
 
 ## Discovery and evidence
 
