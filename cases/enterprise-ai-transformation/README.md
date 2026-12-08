@@ -1,53 +1,63 @@
-# Start SA — Enterprise AI Transformation
+# Enterprise AI Transformation
 
-> Public, anonymized case. Company, product and internal-system names are intentionally omitted.
+> Public, anonymized case. Company, restricted product names and internal systems are intentionally omitted.
 
-## Executive summary
+![AI transformation portfolio](../../assets/ai-portfolio-evolution.svg)
 
-An enterprise AI portfolio needed clearer investment logic, stronger business ownership and a path from promising initiatives to sustainable operation. As Product Manager, I managed a portfolio of 21 AI initiatives, orchestrated stakeholders around priorities and helped connect delivery to 51 FTE-equivalent of released operational capacity.
+## Executive decision
 
-## Business context
+An enterprise portfolio had more AI demand than available delivery capacity. The original ambition targeted approximately 100 FTE-equivalent, but capacity and business engagement could not support the complete scope. I led a reprioritization around strategic relevance, business need and expected impact.
 
-AI demand was growing across business areas, but initiatives competed for specialist capacity and varied in maturity, evidence and operational readiness.
+The resulting portfolio governed **21 initiatives**, structured an operating model for **60 AI agents** and connected implementation to **51 FTE-equivalent of released operational capacity**.
 
-## Problem and users
+## Portfolio state
 
-Business sponsors needed a transparent way to compare opportunities. Delivery teams needed sharper scope and dependencies. End users needed trustworthy solutions embedded in real workflows.
+| Maturity | Initiatives | Decision meaning |
+| --- | ---: | --- |
+| Production | **5** | Operating with confirmed ownership |
+| Assisted operation | **7** | Live with monitoring and human support |
+| In development | **4** | Shaped and moving through delivery |
+| Temporarily deprioritized | **5** | Capacity redirected to higher-value work |
 
-## My role and team boundaries
+![Portfolio maturity roadmap](../../assets/ai-portfolio-roadmap.svg)
 
-I acted as Product Manager and stakeholder orchestrator across business and technical teams. I drove portfolio visibility, prioritization, governance and value conversations. Architecture, model engineering, security, legal approval and operational ownership remained shared with their respective specialists.
+## Problem and evidence
 
-## Discovery and evidence
+Demand spanned people, finance, logistics and other business areas. The core problem was not a lack of ideas; initiatives varied in maturity, process evidence, ownership and operational readiness. Business sponsors needed transparent investment logic, delivery teams needed sharper scope and end users needed trustworthy solutions embedded in real work.
 
-The 21 initiatives covered process transformation across people, finance, logistics and other business areas. Each area reviewed its processes and shaped the operating changes required to advance AI adoption—not only the technology implementation.
+## Options considered
 
-## Product strategy
+| Option | Benefit | Risk | Decision |
+| --- | --- | --- | --- |
+| Maintain broad experimentation | Wider learning | Diluted delivery capacity | Not selected as the main model |
+| Focus only on automation potential | Clear efficiency narrative | Weak adoption and ownership | Rejected |
+| Prioritize strategy × need × impact | Stronger execution and accountability | Some opportunities wait | **Selected** |
 
-The initial ambition was approximately 100 FTE-equivalent of benefit. Development capacity and business engagement could not support the original scope, so I led a reprioritization based on strategic relevance, business need and expected impact. The revised portfolio used explicit selection criteria, accountable business ownership and an operating model for 60 AI agents.
+## What I owned
 
-## Options and trade-offs
+- Portfolio visibility, initiative comparison and recurring decision forums.
+- Stakeholder orchestration across business executives, transformation leadership and technical teams.
+- Initiative shaping, dependencies, checkpoints and value conversations.
+- Agent operating-model view connecting purpose, ownership and portfolio relationships.
+- Reprioritization when the initial ambition exceeded available delivery capacity.
 
-- Broad experimentation increased learning breadth but diluted delivery capacity.
-- Narrow focus improved execution but risked missing emerging opportunities.
-- Automation potential mattered, but adoption, quality and human escalation were required guardrails.
+Architecture, model engineering, security, legal approval and operational ownership remained shared with specialist teams.
 
-## Roadmap and delivery
+## KPI tree
 
-Of the 21 initiatives, **5 are in production**, **7 are in assisted operation**, **5 are temporarily deprioritized** and **4 remain in development**. The operating cadence covers opportunity review, portfolio selection, initiative shaping, delivery checkpoints, assisted operation and value review.
+![AI portfolio KPI tree](../../assets/ai-kpi-tree.svg)
 
-## Metrics and outcomes
+The outcome metric was realized operational capacity, supported by active use, task quality, time released, latency, cost per task, human escalation and initiative maturity. The KPI tree separates delivery activity from realized value.
 
-The portfolio connected initiative progression and adoption with operational capacity. The reported result was **51 FTE-equivalent of capacity released** across the portfolio. This represents operational capacity, not headcount reduction or automatic cash savings. Supporting measures included active use, task quality, time released, cost per task, latency, human escalation and realized business value.
+## Outcome and boundaries
 
-## Lessons learned
+The confirmed result was **51 FTE-equivalent released** across the portfolio. This is operational capacity — not headcount reduction or automatic cash savings. Financial savings and reach will only be published with confirmed period, source and calculation method.
 
-Portfolio discipline is as important as model performance. AI initiatives become products only when ownership, workflow fit, quality thresholds and operating routines are explicit.
+## What I would improve next
 
-## Next steps
+- Add initiative-level baselines and confidence levels to every value case.
+- Formalize review triggers for scale, pause and retirement decisions.
+- Publish a fully synthetic portfolio decision log as an additional evidence layer.
 
-- Add a sanitized decision-flow diagram after confidentiality review.
-- Add financial savings and reach only when the exact values, period and calculation method are confirmed.
-
-[← Back to profile](../../README.md)
+[View the visual showcase](../../showcases/ai-transformation/README.md) · [← Back to profile](../../README.md)
 
