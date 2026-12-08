@@ -13,6 +13,8 @@
 <p align="center">
   <a href="showcases/README.md"><strong>Explore the 3 flagship showcases</strong></a> ·
   <a href="https://www.linkedin.com/in/caio-da-silva/">LinkedIn</a> ·
+  <a href="resume/pt-br.md">CV PT</a> ·
+  <a href="resume/en.md">Resume EN</a> ·
   <a href="cases/enterprise-ai-transformation/README.md">AI portfolio case</a> ·
   <a href="toolkit/README.md">Product toolkit</a>
 </p>
@@ -72,6 +74,6 @@ Reusable examples covering [portfolio management](toolkit/portfolio-management.m
 
 ## Contact
 
-For AI Product Manager, Senior Product Manager and Product Lead opportunities, connect with me on **[LinkedIn](https://www.linkedin.com/in/caio-da-silva/)**.
+For AI Product Manager, Senior Product Manager and Product Lead opportunities, connect with me on **[LinkedIn](https://www.linkedin.com/in/caio-da-silva/)** or review my [CV in Portuguese](resume/pt-br.md) and [resume in English](resume/en.md).
 
 
