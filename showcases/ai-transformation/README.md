@@ -30,6 +30,12 @@ The choice reduced breadth in exchange for execution quality. Five initiatives w
 
 The portfolio operated as a maturity system rather than a feature calendar: assess the process, shape the opportunity, validate the solution, operate with assistance, then scale only after quality and ownership were clear.
 
+## Product I built to run the transformation
+
+I designed and built an internal portfolio-control application that consolidated AI initiatives, agent ownership, maturity stages and FTE-equivalent evolution into one decision system. The product replaced fragmented status reporting with a shared view for portfolio reviews, prioritization and executive communication.
+
+Its differentiator was the connection between **delivery progress and realized value**: leaders could see not only what was being built, but which initiatives were advancing, where intervention was required and how operational capacity evolved over time. Source code, infrastructure and raw corporate data remain private.
+
 ## KPI tree
 
 ![AI portfolio KPI tree](../../assets/ai-kpi-tree.svg)
