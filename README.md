@@ -11,7 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="showcases/README.md"><strong>Explore the 3 flagship showcases</strong></a> ·
+  <a href="https://ai-transformation-control-tower-caio.springbrioche128.chatgpt.site"><strong>Open the live AI Control Tower</strong></a> ·
+  <a href="showcases/README.md">Explore the 3 flagship showcases</a> ·
   <a href="https://www.linkedin.com/in/caio-da-silva/">LinkedIn</a> ·
   <a href="resume/pt-br.md">CV PT</a> ·
   <a href="resume/en.md">Resume EN</a> ·
