@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="A synthetic AI portfolio control tower demonstrating product strategy, governance and value realization.">
+  <title>AI Transformation Control Tower</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#overview" aria-label="Control Tower home"><span class="brand-mark">C</span><span>Control Tower</span></a>
+      <nav aria-label="Primary navigation">
+        <button class="nav-item active" data-view="overview"><span>◫</span>Overview</button>
+        <button class="nav-item" data-view="portfolio"><span>◇</span>Portfolio</button>
+        <button class="nav-item" data-view="agents"><span>✣</span>Agent map</button>
+        <button class="nav-item" data-view="decisions"><span>◎</span>Decision room</button>
+      </nav>
+      <div class="sidebar-note"><span class="safe-dot"></span><strong>Synthetic demo</strong><p>No corporate data, code or identities.</p></div>
+      <a class="profile-link" href="https://github.com/caiodasilva-PM" target="_blank" rel="noreferrer">Caio da Silva<br><small>AI Product Manager</small></a>
+    </aside>
+
+    <main>
+      <header class="topbar">
+        <div><p class="eyebrow">AI PORTFOLIO OPERATING SYSTEM</p><h1 id="page-title">Executive overview</h1></div>
+        <div class="top-actions"><span class="updated">Updated · synthetic snapshot</span><button class="present" id="present-btn">Presentation mode</button></div>
+      </header>
+
+      <section class="view active" id="overview">
+        <div class="hero-grid">
+          <article class="hero-card">
+            <div class="hero-copy"><span class="pill">PORTFOLIO HEALTH · 82</span><h2>From AI activity<br>to realized value.</h2><p>A decision system connecting strategic fit, delivery maturity, agent ownership and released operational capacity.</p></div>
+            <div class="radar" aria-label="Portfolio health score 82 out of 100"><div class="radar-core"><strong>82</strong><span>/100</span></div></div>
+          </article>
+          <article class="decision-card"><p class="eyebrow">THIS WEEK'S DECISION</p><h3>Move capacity to high-readiness initiatives</h3><p>Three assisted-operation initiatives have stronger ownership and measurable value signals than two items still in discovery.</p><div class="decision-meta"><span>Expected upside</span><strong>+7.4 FTE-eq</strong></div><button id="open-decision">Review recommendation</button></article>
+        </div>
+
+        <div class="metric-grid" aria-label="Portfolio metrics">
+          <article><span>AI initiatives</span><strong>21</strong><small>12 producing value</small></article>
+          <article><span>AI agents mapped</span><strong>60</strong><small>8 business domains</small></article>
+          <article><span>Capacity released</span><strong>51</strong><small>FTE-equivalent</small></article>
+          <article><span>Production quality</span><strong>96.2%</strong><small>+2.4 pp vs. baseline</small></article>
+        </div>
+
+        <div class="content-grid">
+          <article class="panel maturity-panel"><div class="panel-head"><div><p class="eyebrow">MATURITY FLOW</p><h3>Initiatives by stage</h3></div><button class="text-button" data-jump="portfolio">Explore portfolio</button></div><div id="stage-chart" class="stage-chart"></div><div class="legend"><span><i class="prod"></i>Production</span><span><i class="assist"></i>Assisted</span><span><i class="build"></i>Build</span><span><i class="hold"></i>Deprioritized</span></div></article>
+          <article class="panel value-panel"><div class="panel-head"><div><p class="eyebrow">VALUE REALIZATION</p><h3>Released capacity</h3></div><select id="value-range" aria-label="Capacity time range"><option value="12">12 months</option><option value="6">6 months</option></select></div><div class="value-total"><strong>51 FTE-eq</strong><span>confirmed operational capacity</span></div><svg id="value-chart" viewBox="0 0 600 190" role="img" aria-label="Capacity released over time"></svg></article>
+        </div>
+
+        <article class="panel risk-panel"><div class="panel-head"><div><p class="eyebrow">PORTFOLIO ATTENTION</p><h3>Where PM intervention matters</h3></div><span class="risk-count">3 active signals</span></div><div id="risk-list" class="risk-list"></div></article>
+      </section>
+
+      <section class="view" id="portfolio">
+        <div class="section-intro"><div><h2>Portfolio command center</h2><p>Prioritize by strategic relevance, business need, expected impact and readiness.</p></div><div class="filters"><button class="filter active" data-stage="All">All</button><button class="filter" data-stage="Production">Production</button><button class="filter" data-stage="Assisted">Assisted</button><button class="filter" data-stage="Build">Build</button></div></div>
+        <div class="portfolio-layout"><div class="panel table-wrap"><table><thead><tr><th>Initiative</th><th>Domain</th><th>Stage</th><th>Priority</th><th>FTE-eq</th><th>Health</th></tr></thead><tbody id="portfolio-table"></tbody></table></div><aside class="panel detail-panel" id="initiative-detail"><p class="eyebrow">SELECT AN INITIATIVE</p><h3>Decision context appears here</h3><p>Open an item to inspect outcome, ownership, evidence and next decision.</p></aside></div>
+      </section>
+
+      <section class="view" id="agents">
+        <div class="section-intro"><div><h2>Agent operating model</h2><p>Purpose, ownership and human escalation before autonomy.</p></div><span class="pill">60 AGENTS · SYNTHETIC MODEL</span></div>
+        <div class="agent-layout"><article class="panel org-map"><div class="central-node"><strong>AI Portfolio</strong><span>Governance layer</span></div><div id="domain-nodes"></div></article><article class="panel"><p class="eyebrow">OPERATING PRINCIPLES</p><h3>Scale with control</h3><ol class="principles"><li><span>01</span><div><strong>Named purpose</strong><p>Every agent maps to a user problem and portfolio outcome.</p></div></li><li><span>02</span><div><strong>Human escalation</strong><p>Confidence thresholds define when decisions return to people.</p></div></li><li><span>03</span><div><strong>Value review</strong><p>Quality, adoption and released capacity are reviewed together.</p></div></li></ol></article></div>
+      </section>
+
+      <section class="view" id="decisions">
+        <div class="section-intro"><div><h2>Decision room</h2><p>Make trade-offs explicit and preserve why the portfolio changed.</p></div><button class="present" id="copy-pitch">Copy recruiter pitch</button></div>
+        <div class="decision-grid" id="decision-grid"></div>
+        <article class="panel pitch-card"><p class="eyebrow">PM NARRATIVE</p><blockquote>“I designed a portfolio-control product that connected 21 AI initiatives, 60 agents, maturity and released capacity in one decision system. It moved executive conversations from status reporting to prioritization and value realization.”</blockquote><p>This public demo is an independent reconstruction using synthetic records. Confirmed aggregate outcomes are presented as portfolio evidence; company identities, source code and operational data remain private.</p></article>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="decision-dialog"><button class="dialog-close" aria-label="Close">×</button><p class="eyebrow">RECOMMENDATION</p><h2>Rebalance for readiness and value</h2><p>Move one delivery squad from two low-readiness discovery items to three assisted-operation initiatives with accountable owners, validated workflows and measurable capacity signals.</p><div class="dialog-grid"><div><span>Why now</span><strong>Delivery capacity is constrained</strong></div><div><span>Expected value</span><strong>+7.4 FTE-equivalent</strong></div><div><span>Guardrail</span><strong>Quality ≥ 95%</strong></div><div><span>Review</span><strong>30-day value checkpoint</strong></div></div></dialog>
+  <div class="toast" id="toast" role="status">Pitch copied</div>
+  <script src="app.js"></script>
+</body>
+</html>
+
