@@ -2,6 +2,12 @@
 
 ![AI transformation portfolio](../../assets/ai-portfolio-evolution.svg)
 
+## Interactive product proof
+
+**[Open the AI Transformation Control Tower →](https://ai-transformation-control-tower-caio.springbrioche128.chatgpt.site)**
+
+Explore a recruiter-safe, synthetic product demonstration covering portfolio maturity, agent ownership, released capacity, risks and executive decisions. [Review the public source](../../demos/ai-transformation-control-tower/README.md).
+
 ## The result in one minute
 
 | Portfolio signal | Confirmed result |
