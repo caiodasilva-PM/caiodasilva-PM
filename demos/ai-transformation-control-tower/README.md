@@ -1,5 +1,7 @@
 # AI Transformation Control Tower
 
+**[Open the live interactive demo](https://ai-transformation-control-tower-caio.springbrioche128.chatgpt.site)**
+
 A synthetic, recruiter-safe product demo showing how an AI Product Manager can govern initiatives, agent ownership, delivery maturity and value realization in one decision system.
 
 ## Why this exists
