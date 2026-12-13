@@ -38,3 +38,7 @@ I can frame the problem, map the workflow, design the information architecture, 
 
 [← All showcases](../README.md) · [IAGENE private portfolio repository](https://github.com/caiodasilva-PM/projetoiagene)
 
+
+## Related 0→1 client product
+
+The **[SMB Operations Platform](../smb-operations-platform/README.md)** shows the full product path from partner discovery and AS IS mapping to TO BE design, functional architecture and delivery orchestration.
