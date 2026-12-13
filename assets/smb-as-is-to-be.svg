@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="t d">
+<title id="t">Operational transformation from AS IS to TO BE</title><desc id="d">A fragmented paper and spreadsheet process becomes an integrated traceable product journey.</desc>
+<defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#08162d"/><stop offset="1" stop-color="#173461"/></linearGradient></defs>
+<rect width="1200" height="520" rx="30" fill="url(#bg)"/>
+<text x="58" y="64" fill="#79ddca" font-family="Inter,Segoe UI,sans-serif" font-size="17" font-weight="800" letter-spacing="2">0→1 OPERATIONS TRANSFORMATION</text>
+<text x="58" y="110" fill="#fff" font-family="Inter,Segoe UI,sans-serif" font-size="34" font-weight="750">From fragmented records to one product journey</text>
+<g font-family="Inter,Segoe UI,sans-serif">
+<rect x="58" y="150" width="460" height="300" rx="23" fill="#ffffff0c" stroke="#ffffff24"/>
+<text x="88" y="193" fill="#ffb4bd" font-size="17" font-weight="800">AS IS · MANUAL &amp; INCONSISTENT</text>
+<g fill="#fff" font-size="16"><text x="100" y="250">Paper records</text><text x="300" y="250">Disconnected sheets</text><text x="100" y="330">Different standards</text><text x="300" y="330">Limited traceability</text></g>
+<g fill="#e7607b"><circle cx="89" cy="245" r="5"/><circle cx="289" cy="245" r="5"/><circle cx="89" cy="325" r="5"/><circle cx="289" cy="325" r="5"/></g>
+<path d="M118 275C180 300 230 280 300 300M175 350C230 375 320 365 390 340" fill="none" stroke="#e7607b" stroke-width="2" stroke-dasharray="6 7" opacity=".65"/>
+<circle cx="590" cy="300" r="43" fill="#f5b73f"/><text x="590" y="309" text-anchor="middle" fill="#08162d" font-size="25" font-weight="900">TO</text>
+<rect x="662" y="150" width="480" height="300" rx="23" fill="#ffffff10" stroke="#4e83ce"/>
+<text x="692" y="193" fill="#79ddca" font-size="17" font-weight="800">TO BE · INTEGRATED &amp; TRACEABLE</text>
+<path d="M712 290H1090" stroke="#3977f6" stroke-width="5"/>
+<g fill="#79ddca"><circle cx="730" cy="290" r="19"/><circle cx="844" cy="290" r="19"/><circle cx="958" cy="290" r="19"/><circle cx="1072" cy="290" r="19"/></g>
+<g fill="#fff" font-size="14" font-weight="700" text-anchor="middle"><text x="730" y="338">Customer</text><text x="844" y="338">Proposal</text><text x="958" y="338">Order</text><text x="1072" y="338">Delivery</text></g>
+<rect x="718" y="375" width="370" height="42" rx="21" fill="#183e69"/><text x="903" y="402" text-anchor="middle" fill="#a9d9ff" font-size="14" font-weight="700">Shared data · dashboards · AI agents</text>
+</g></svg>
+
