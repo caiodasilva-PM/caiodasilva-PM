@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://ai-transformation-control-tower-caio.springbrioche128.chatgpt.site"><strong>Open the live AI Control Tower</strong></a> ·
-  <a href="showcases/README.md">Explore the 3 flagship showcases</a> ·
+  <a href="showcases/README.md">Explore the flagship showcases</a> ·
   <a href="https://www.linkedin.com/in/caio-da-silva/">LinkedIn</a> ·
   <a href="resume/pt-br.md">CV PT</a> ·
   <a href="resume/en.md">Resume EN</a> ·
@@ -62,6 +62,10 @@ I combine product judgment with hands-on execution:
 - Use discovery, usage evidence and outcome-led roadmaps to guide delivery.
 - Define KPI trees, baselines, guardrails and value-review routines.
 - Build AI-assisted prototypes to accelerate learning without bypassing security or engineering ownership.
+
+### [04 — SMB operations platform](showcases/smb-operations-platform/README.md)
+
+Independent 0→1 product work: AS IS discovery, TO BE redesign and orchestration of an integrated management platform using synthetic public evidence.
 
 ## More case studies
 
